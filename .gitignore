@@ -1,0 +1,24 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Original dataset and generated face images
+images/
+annotations/
+cropped_faces/
+cleaned_faces/
+dataset_split/
+
+# Trained model
+*.pth
+*.pt
+
+# Temporary files
+.env
+.DS_Store

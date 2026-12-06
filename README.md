@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Face Mask Classification Using Machine Learning and CNN
 
@@ -69,3 +70,7 @@ The background intervention also indicates that the model
 is sensitive to image context.
 
 This project is an academic coursework experiment.
+=======
+# Face-Mask-Classification
+Face Mask Classification using Logistic Regression and CNN with Model Evaluation, Error Analysis and Background Sensitivity Experiments.
+>>>>>>> 2b07a50f05df6a9a22bddff132967d9f5c1e4dda
